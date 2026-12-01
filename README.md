@@ -25,3 +25,5 @@
 **Mình đã áp dụng ở đâu**
 1. Mình áp dụng hai ngưỡng line-height lên màn hình số dư của app ngân hàng: nhãn "Số dư tài khoản" 21px (1.5), số tiền 24px (1.5), dòng "NÂNG HẠNG" 15px (1.5).
 2. Mình đối chiếu với app thật: hai dòng "Nạp tiền điện thoại" cách nhau 21,1px, tỷ lệ 1,51 trên chữ 14px, nằm trong ngưỡng 1,4 đến 1,6.
+
+[Xem Design tại đây](https://www.figma.com/design/oh9UHlCfnrxXNe1jbYdcmB/HCM-KS26-CNTT1_IT103_Session02_Ex04?node-id=0-1&t=UP2k4k8GJbbEuoLF-1)
